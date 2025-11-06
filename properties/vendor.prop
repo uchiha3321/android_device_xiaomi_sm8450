@@ -159,6 +159,11 @@ vendor.gralloc.disable_ubwc=0
 
 # hwui
 debug.sf.enable_adpf_cpu_hint=true
+debug.sf.phase_offset_ns=5000000
+debug.sf.disable_backpressure=1
+debug.sf.adpf_rate_limit_ns=10000000
+debug.hwui.renderer=skiagl
+debug.hwui.use_hint_manager=true
 
 # Incremental
 ro.incremental.enable=yes
